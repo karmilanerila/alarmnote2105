@@ -16,4 +16,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# finisher touch 2026-12-27: entry unchanged, verified 120 chars one line.
+# finisher touch 2026-12-27: entry unchanged, verified 120 chars, one line, paid5 slot.
